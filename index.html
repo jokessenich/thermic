@@ -11,7 +11,7 @@
 
 <!-- Primary SEO -->
 <title>Thermic — Mobile Sauna Rental in Ann Arbor, MI | Portable Sauna & Cold Plunge</title>
-<meta name="description" content="Thermic is a mobile sauna in Ann Arbor, Michigan. Rent our portable wood-fired sauna and cold plunge for parties, events, and weekends. Call or text Nick to book — (734) 531-8005." />
+<meta name="description" content="Thermic is a mobile sauna in Ann Arbor, Michigan. Rent our portable wood-fired sauna for parties, events, and weekends. Call or text Nick to book — (734) 531-8005." />
 <meta name="keywords" content="mobile sauna ann arbor, sauna rental, sauna, portable sauna, party sauna, mobile spa, cold plunge, ann arbor sauna, wood-fired sauna" />
 <meta name="author" content="Thermic Mobile Sauna" />
 <meta name="robots" content="index, follow" />
@@ -22,29 +22,27 @@
 <meta name="geo.position" content="42.2808;-83.7430" />
 <meta name="ICBM" content="42.2808, -83.7430" />
 
-<!-- Canonical — update once hosted at the real domain -->
 <link rel="canonical" href="https://thermicsauna.com/" />
 
-<!-- Open Graph (social sharing: Facebook, iMessage link previews, etc.) -->
+<!-- Open Graph -->
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Thermic Mobile Sauna" />
 <meta property="og:title" content="Thermic — Mobile Sauna Rental in Ann Arbor, MI" />
-<meta property="og:description" content="A wood-fired mobile sauna and cold plunge, brought to you. Rent for parties, events, and weekends in Ann Arbor and the surrounding area." />
+<meta property="og:description" content="A wood-fired mobile sauna, brought to you. Rent for parties, events, and weekends in Ann Arbor and the surrounding area." />
 <meta property="og:url" content="https://thermicsauna.com/" />
 <meta property="og:image" content="https://thermicsauna.com/thermic-logo.png" />
 <meta property="og:locale" content="en_US" />
 
-<!-- Twitter / X -->
+<!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Thermic — Mobile Sauna Rental in Ann Arbor, MI" />
-<meta name="twitter:description" content="A wood-fired mobile sauna and cold plunge, brought to you. Call or text Nick to book." />
+<meta name="twitter:description" content="A wood-fired mobile sauna, brought to you. Call or text Nick to book." />
 <meta name="twitter:image" content="https://thermicsauna.com/thermic-logo.png" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,200;0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Inter+Tight:wght@300;400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
-<script defer src="https://cloud.umami.is/script.js" data-website-id="0a03386e-46fc-48be-960f-89c6ab8ad695"></script>
-  <style>
+<style>
   :root {
     --cream: #f3ead8;
     --cream-warm: #ede1c9;
@@ -59,7 +57,6 @@
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html { scroll-behavior: smooth; }
 
-  /* Visually hidden but readable by screen readers and search engines */
   .sr-only {
     position: absolute;
     width: 1px; height: 1px;
@@ -80,7 +77,6 @@
     overflow-x: hidden;
   }
 
-  /* Paper grain */
   body::before {
     content: '';
     position: fixed;
@@ -92,7 +88,6 @@
     background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 300 300' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.2'/%3E%3C/svg%3E");
   }
 
-  /* Tongue-and-groove horizontal plank lines */
   .planks {
     position: fixed;
     inset: 0;
@@ -104,7 +99,7 @@
     background-size: 100% 160px;
   }
 
-  /* NAV — minimal */
+  /* NAV */
   nav {
     position: sticky;
     top: 0;
@@ -119,7 +114,7 @@
   }
 
   .nav-mark {
-    display: flex;
+    display: inline-flex;
     align-items: center;
     gap: 10px;
     font-family: 'Inter Tight', sans-serif;
@@ -128,12 +123,13 @@
     letter-spacing: 0.3em;
     text-transform: uppercase;
     color: var(--walnut);
+    text-decoration: none;
   }
 
   .nav-right {
     display: flex;
     align-items: center;
-    gap: 1.5rem;
+    gap: 1.75rem;
   }
 
   .nav-link {
@@ -143,7 +139,7 @@
     font-size: 11px;
     letter-spacing: 0.15em;
     text-transform: uppercase;
-    opacity: 0.75;
+    opacity: 0.7;
     transition: opacity 0.3s;
   }
 
@@ -176,6 +172,10 @@
     background: var(--ember);
   }
 
+  @media (max-width: 820px) {
+    .nav-links { display: none; }
+  }
+
   @media (max-width: 640px) {
     nav { padding: 0.85rem 1.25rem; }
     .nav-mark { font-size: 0.75rem; letter-spacing: 0.25em; }
@@ -184,7 +184,7 @@
     .nav-call { padding: 9px 12px; }
   }
 
-  /* HERO — logo-centric */
+  /* HERO */
   .hero {
     position: relative;
     z-index: 2;
@@ -201,8 +201,6 @@
     width: min(560px, 88vw);
     height: auto;
     margin-bottom: 2.5rem;
-    /* Multiply blends the logo's light paper background into the cream page
-       so only the dark marks show, like it's printed on the same paper */
     mix-blend-mode: multiply;
     display: block;
   }
@@ -290,16 +288,7 @@
     .hero-head { font-size: 1.4rem; }
   }
 
-  /* OFFERINGS — three tiers, no pricing */
-  .offerings {
-    position: relative;
-    z-index: 2;
-    padding: 5rem 2.5rem;
-    max-width: 1100px;
-    margin: 0 auto;
-    border-top: 1px solid var(--rule);
-  }
-
+  /* SECTION HEADER UTILITIES */
   .section-label {
     font-family: 'JetBrains Mono', monospace;
     font-size: 10px;
@@ -337,6 +326,114 @@
 
   .section-title em { font-style: italic; color: var(--ember); font-weight: 300; }
 
+  /* ABOUT US */
+  .about {
+    position: relative;
+    z-index: 2;
+    padding: 5rem 2.5rem;
+    max-width: 1100px;
+    margin: 0 auto;
+    border-top: 1px solid var(--rule);
+  }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 3rem;
+    align-items: start;
+  }
+
+  .about-left h2 {
+    font-family: 'Fraunces', serif;
+    font-weight: 200;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    margin-bottom: 1.25rem;
+    max-width: 14ch;
+  }
+
+  .about-left h2 em { font-style: italic; color: var(--ember); font-weight: 300; }
+
+  .about-left .section-label {
+    justify-content: flex-start;
+    margin-bottom: 1.25rem;
+  }
+
+  .about-left .section-label::after { display: none; }
+
+  .about-right {
+    border-left: 1px solid var(--rule);
+    padding-left: 3rem;
+  }
+
+  .about-right p {
+    font-family: 'Fraunces', serif;
+    font-weight: 300;
+    font-size: 1.15rem;
+    line-height: 1.6;
+    margin-bottom: 1.25rem;
+    max-width: 48ch;
+  }
+
+  .about-right p:last-child { margin-bottom: 0; }
+
+  .about-right p em { font-style: italic; color: var(--ember); }
+
+  .about-right .highlight {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ember);
+    font-weight: 500;
+  }
+
+  .about-signatures {
+    display: flex;
+    gap: 2rem;
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+  }
+
+  .signature {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .signature .name {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 1.3rem;
+    color: var(--walnut);
+  }
+
+  .signature .role {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    opacity: 0.6;
+  }
+
+  @media (max-width: 820px) {
+    .about-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .about-right { border-left: none; padding-left: 0; border-top: 1px solid var(--rule); padding-top: 2rem; }
+    .about { padding: 3.5rem 1.25rem; }
+  }
+
+  /* OFFERINGS — with prices */
+  .offerings {
+    position: relative;
+    z-index: 2;
+    padding: 5rem 2.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    border-top: 1px solid var(--rule);
+  }
+
   .offerings-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -351,9 +448,18 @@
     padding: 2.5rem 2rem;
     background: var(--cream);
     transition: background 0.4s;
+    display: flex;
+    flex-direction: column;
   }
 
   .offer:hover { background: var(--cream-warm); }
+
+  .offer-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 1.5rem;
+  }
 
   .offer-num {
     font-family: 'JetBrains Mono', monospace;
@@ -361,7 +467,29 @@
     letter-spacing: 0.3em;
     text-transform: uppercase;
     opacity: 0.5;
-    margin-bottom: 1.5rem;
+  }
+
+  .offer-price {
+    font-family: 'Fraunces', serif;
+    font-size: 1.75rem;
+    font-weight: 300;
+    font-style: italic;
+    color: var(--ember);
+    letter-spacing: -0.02em;
+    line-height: 1;
+  }
+
+  .offer-price .unit {
+    display: block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    opacity: 0.6;
+    color: var(--walnut);
+    font-style: normal;
+    margin-top: 4px;
+    text-align: right;
   }
 
   .offer h3 {
@@ -381,6 +509,7 @@
     opacity: 0.8;
     font-weight: 400;
     max-width: 32ch;
+    flex: 1;
   }
 
   @media (max-width: 900px) {
@@ -389,7 +518,134 @@
     .offerings { padding: 3rem 1.25rem; }
   }
 
-  /* BOOK — contact card */
+  /* GOOD TO KNOW */
+  .good {
+    position: relative;
+    z-index: 2;
+    padding: 5rem 2.5rem;
+    max-width: 1100px;
+    margin: 0 auto;
+    border-top: 1px solid var(--rule);
+  }
+
+  .good-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0;
+    border-top: 1px solid var(--rule);
+  }
+
+  .good-item {
+    padding: 2rem 0;
+    border-bottom: 1px solid var(--rule);
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 1.5rem;
+    align-items: start;
+  }
+
+  .good-item:nth-child(odd) {
+    padding-right: 2rem;
+    border-right: 1px solid var(--rule);
+  }
+
+  .good-item:nth-child(even) {
+    padding-left: 2rem;
+  }
+
+  .good-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    opacity: 0.6;
+    padding-top: 4px;
+  }
+
+  .good-body {
+    font-family: 'Fraunces', serif;
+    font-size: 1.05rem;
+    font-weight: 300;
+    line-height: 1.5;
+    letter-spacing: -0.005em;
+  }
+
+  .good-body em { font-style: italic; color: var(--ember); }
+
+  @media (max-width: 820px) {
+    .good-grid { grid-template-columns: 1fr; }
+    .good-item:nth-child(odd),
+    .good-item:nth-child(even) { padding: 1.75rem 0; border-right: none; }
+    .good { padding: 3.5rem 1.25rem; }
+    .good-item { grid-template-columns: 1fr; gap: 0.5rem; }
+  }
+
+  /* HOUSE RULES */
+  .rules {
+    position: relative;
+    z-index: 2;
+    background: var(--cream-warm);
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    padding: 5rem 2.5rem;
+  }
+
+  .rules-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  .rules-list {
+    list-style: none;
+    counter-reset: rule;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem 3rem;
+  }
+
+  .rules-list li {
+    counter-increment: rule;
+    display: grid;
+    grid-template-columns: 50px 1fr;
+    gap: 1.25rem;
+    align-items: start;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .rules-list li::before {
+    content: counter(rule, decimal-leading-zero);
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 1.75rem;
+    font-weight: 300;
+    color: var(--ember);
+    line-height: 1;
+    padding-top: 2px;
+  }
+
+  .rules-list .rule-head {
+    font-family: 'Fraunces', serif;
+    font-size: 1.15rem;
+    font-weight: 400;
+    display: block;
+    margin-bottom: 4px;
+    letter-spacing: -0.005em;
+  }
+
+  .rules-list .rule-body {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    opacity: 0.8;
+    font-weight: 400;
+  }
+
+  @media (max-width: 820px) {
+    .rules-list { grid-template-columns: 1fr; gap: 1.25rem; }
+    .rules { padding: 3.5rem 1.25rem; }
+  }
+
+  /* BOOK */
   .book {
     position: relative;
     z-index: 2;
@@ -438,16 +694,6 @@
     font-style: italic;
     font-weight: 300;
     color: var(--cedar);
-  }
-
-  .book-sub {
-    font-size: 1rem;
-    opacity: 0.8;
-    margin-bottom: 3rem;
-    font-weight: 400;
-    max-width: 42ch;
-    margin-left: auto;
-    margin-right: auto;
   }
 
   .book-contact {
@@ -527,7 +773,6 @@
     footer { padding: 2rem 1.25rem; justify-content: center; text-align: center; }
   }
 
-  /* Reveal */
   .reveal { opacity: 0; transform: translateY(16px); transition: opacity 1s ease, transform 1s ease; }
   .reveal.in { opacity: 1; transform: translateY(0); }
 
@@ -538,9 +783,11 @@
 <div class="planks" aria-hidden="true"></div>
 
 <nav>
-  <span class="nav-mark">Thermic</span>
+  <a href="#" class="nav-mark">Thermic</a>
   <div class="nav-right">
-    <a href="gallery.html" class="nav-link">Gallery</a>
+    <a href="#about" class="nav-link nav-links">About</a>
+    <a href="gallery.html" class="nav-link nav-links">Gallery</a>
+    <a href="#rentals" class="nav-link nav-links">Rentals</a>
     <a href="tel:+17345318005" class="nav-call">
       <span class="dot"></span>
       <span class="label">Nick ·&nbsp;</span>(734) 531-8005
@@ -554,7 +801,7 @@
   <div class="hero-tag">Ann Arbor, Michigan</div>
 
   <h1 class="hero-head">
-    <span class="sr-only">Thermic Mobile Sauna — portable wood-fired sauna rental and cold plunge in Ann Arbor, Michigan. Perfect for parties, private events, and weekends. </span>
+    <span class="sr-only">Thermic Mobile Sauna — portable wood-fired sauna rental in Ann Arbor, Michigan. Perfect for parties, private events, and weekends. </span>
     A wood-fired sauna, <em>brought to you.</em>
   </h1>
 
@@ -568,32 +815,143 @@
   </div>
 </header>
 
-<section class="offerings">
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-grid">
+    <div class="about-left">
+      <div class="section-label reveal">About us</div>
+      <h2 class="reveal">Built by <em>two brothers.</em></h2>
+      <div class="about-signatures">
+        <div class="signature">
+          <span class="name">Nick</span>
+          <span class="role">Wilkinson</span>
+        </div>
+        <div class="signature">
+          <span class="name">Jake</span>
+          <span class="role">Wilkinson</span>
+        </div>
+      </div>
+    </div>
+    <div class="about-right">
+      <p class="reveal">The mobile sauna was built by brothers <em>Nick and Jake Wilkinson</em> in Ann Arbor, Michigan.</p>
+      <p class="reveal">We started with an empty cargo trailer and turned it into a cedar sauna with a small entry foyer and a hot room that holds about <em>8 people comfortably</em>.</p>
+      <p class="reveal">The trailer runs interior and ambient exterior lighting off a rechargeable battery — so it's <em>completely off-grid</em>. Park it anywhere level.</p>
+    </div>
+  </div>
+</section>
+
+<!-- RENTAL TIERS with prices -->
+<section class="offerings" id="rentals">
   <div class="section-label reveal">Three ways</div>
   <h2 class="section-title reveal">However you'd like to <em>book it.</em></h2>
 
   <div class="offerings-grid">
     <article class="offer reveal">
-      <div class="offer-num">No. 01</div>
+      <div class="offer-head">
+        <span class="offer-num">No. 01</span>
+        <span class="offer-price">$350<span class="unit">flat rate</span></span>
+      </div>
       <h3>Just <em>drop it off.</em></h3>
-      <p>We deliver the sauna, level it, and leave.</p>
+      <p>We drop off the sauna, level it on-site, and give you a short explanation of how to run it. The rest is yours.</p>
     </article>
 
     <article class="offer reveal">
-      <div class="offer-num">No. 02</div>
+      <div class="offer-head">
+        <span class="offer-num">No. 02</span>
+        <span class="offer-price">$400<span class="unit">flat rate</span></span>
+      </div>
       <h3>Drop off &amp; <em>get it going.</em></h3>
-      <p>We drop off, light the fire, bring it to temp, and walk you through a first round before heading out. You take it from there.</p>
+      <p>We drop off the sauna, light the fire, bring it to temp, make sure everything's set, and leave it to you.</p>
     </article>
 
     <article class="offer reveal">
-      <div class="offer-num">No. 03</div>
+      <div class="offer-head">
+        <span class="offer-num">No. 03</span>
+        <span class="offer-price">$450<span class="unit">first hour · $50 ea. after</span></span>
+      </div>
       <h3>Stay &amp; <em>tend the whole thing.</em></h3>
-      <p>We stay on-site the whole booking — fire tended, advice given.</p>
+      <p>We drop off the sauna and stay the entire booking — tending the fire and making sure everything goes smoothly.</p>
     </article>
   </div>
 </section>
 
-<section class="book">
+<!-- GOOD TO KNOW -->
+<section class="good" id="good">
+  <div class="section-label reveal">Good to know</div>
+  <h2 class="section-title reveal">Before you <em>book.</em></h2>
+
+  <div class="good-grid">
+    <div class="good-item reveal">
+      <span class="good-label">Firewood</span>
+      <p class="good-body">Every rental comes with <em>plenty of firewood</em> to keep you going through the night.</p>
+    </div>
+
+    <div class="good-item reveal">
+      <span class="good-label">Deposit</span>
+      <p class="good-body">A <em>$150 deposit</em> holds your date — fully refundable if cancelled within 7 days of your booking.</p>
+    </div>
+
+    <div class="good-item reveal">
+      <span class="good-label">Delivery</span>
+      <p class="good-body">Free within <em>20 miles</em> of Ann Arbor. Beyond that, $2.00 per mile each way. We'll travel up to about 50 miles out.</p>
+    </div>
+
+    <div class="good-item reveal">
+      <span class="good-label">Dimensions</span>
+      <p class="good-body">The trailer is about <em>14′ long, 7′ wide, 11′ tall</em> with the chimney. Needs a flat, level spot free of low branches.</p>
+    </div>
+  </div>
+</section>
+
+<!-- HOUSE RULES -->
+<section class="rules" id="rules">
+  <div class="rules-inner">
+    <div class="section-label reveal">In the sauna</div>
+    <h2 class="section-title reveal">A few <em>house rules.</em></h2>
+
+    <ol class="rules-list">
+      <li class="reveal">
+        <div>
+          <span class="rule-head">Water on the rocks</span>
+          <span class="rule-body">No more than two ladles at a time — the stove works better with a steady hand.</span>
+        </div>
+      </li>
+      <li class="reveal">
+        <div>
+          <span class="rule-head">Max 8 bathers</span>
+          <span class="rule-body">The hot room is sized for about eight at a time. Rotate in and out as it fills up.</span>
+        </div>
+      </li>
+      <li class="reveal">
+        <div>
+          <span class="rule-head">Wear what's comfortable</span>
+          <span class="rule-body">Suits, shorts, a wrap — up to you. We just ask for something between skin and bench.</span>
+        </div>
+      </li>
+      <li class="reveal">
+        <div>
+          <span class="rule-head">No shoes or sandals</span>
+          <span class="rule-body">Bare feet or clean socks in the hot room. Leave outdoor footwear in the foyer.</span>
+        </div>
+      </li>
+      <li class="reveal">
+        <div>
+          <span class="rule-head">No glass, no food</span>
+          <span class="rule-body">Water's fine. Food and glass stay outside the sauna.</span>
+        </div>
+      </li>
+      <li class="reveal">
+        <div>
+          <span class="rule-head">Quick in, quick out</span>
+          <span class="rule-body">Open the door only as long as you need to — it's how we keep the heat where it belongs.</span>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section class="book" id="book">
   <div class="book-inner">
     <div class="book-label reveal">Ready to book?</div>
     <h2 class="reveal">Just call or <em>text Nick.</em></h2>
@@ -611,7 +969,7 @@
   <span>Ann Arbor, Michigan</span>
 </footer>
 
-<!-- Structured data: this is what gets you into Google's local pack / map results -->
+<!-- Structured data -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -619,12 +977,16 @@
   "@id": "https://thermicsauna.com/#business",
   "name": "Thermic Mobile Sauna",
   "alternateName": ["Thermic", "Thermic Sauna"],
-  "description": "Mobile wood-fired sauna and cold plunge rental in Ann Arbor, Michigan. Available for parties, private events, and weekend rentals.",
+  "description": "Mobile wood-fired sauna rental in Ann Arbor, Michigan. Built by brothers Nick and Jake Wilkinson. Available for parties, private events, and weekend rentals. Holds up to 8 people.",
   "url": "https://thermicsauna.com/",
   "telephone": "+1-734-531-8005",
   "image": "https://thermicsauna.com/thermic-logo.png",
   "logo": "https://thermicsauna.com/thermic-logo.png",
   "priceRange": "$$",
+  "founder": [
+    { "@type": "Person", "name": "Nick Wilkinson" },
+    { "@type": "Person", "name": "Jake Wilkinson" }
+  ],
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Ann Arbor",
@@ -654,18 +1016,25 @@
   "makesOffer": [
     {
       "@type": "Offer",
-      "name": "Mobile Sauna Drop-Off Rental",
-      "description": "We deliver the sauna, level it, and leave."
+      "name": "Mobile Sauna Drop-Off",
+      "description": "We drop off the sauna, level it, and give you a short explanation of how to run it.",
+      "price": "350",
+      "priceCurrency": "USD"
     },
     {
       "@type": "Offer",
       "name": "Mobile Sauna with Setup & Fire-Starting",
-      "description": "We drop off, light the fire, bring the sauna to temperature, and walk you through a first round."
+      "description": "We drop off, light the fire, bring it to temperature, and leave it to you.",
+      "price": "400",
+      "priceCurrency": "USD"
     },
     {
       "@type": "Offer",
-      "name": "Full-Service Mobile Sauna & Cold Plunge",
-      "description": "We stay on-site the whole booking - fire tended, advice given."    }
+      "name": "Full-Service Mobile Sauna with Attendant",
+      "description": "We drop off and stay the entire time tending the fire. $450 for the first hour, $50 per hour after.",
+      "price": "450",
+      "priceCurrency": "USD"
+    }
   ],
   "sameAs": []
 }
